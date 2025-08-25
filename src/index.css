@@ -1,13 +1,55 @@
+/* Resets e tipografia */
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Helvetica Neue', Helvetica, Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  -webkit-text-size-adjust: 100%;
 }
 
 code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Default CSS variables (fallback) */
+:root {
+  --toggle-bg: rgba(255, 255, 255, 0.08);
+  --toggle-border: rgba(255, 255, 255, 0.2);
+  --toggle-thumb-bg: #ffffff;
+  --heading-weight: 500;
+  --body-weight: 300;
+  --tight-tracking: -0.02em;
+}
+
+h1, h2, h3 {
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-weight: var(--heading-weight);
+  letter-spacing: var(--tight-tracking);
+}
+
+p, li, a, span, button {
+  font-weight: var(--body-weight);
+}
+
+/* Dark theme variables */
+:root[data-theme='dark'] {
+  --toggle-bg: rgba(255, 255, 255, 0.08);
+  --toggle-border: rgba(255, 255, 255, 0.2);
+  --toggle-thumb-bg: #ffffff;
+}
+
+/* Light theme variables */
+:root[data-theme='light'] {
+  --toggle-bg: rgba(0, 0, 0, 0.08);
+  --toggle-border: rgba(0, 0, 0, 0.15);
+  --toggle-thumb-bg: #000000;
 }

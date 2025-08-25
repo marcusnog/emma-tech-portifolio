@@ -1,46 +1,160 @@
-# Getting Started with Create React App
+# Emma Tech - Bazar de Produtos Eletrônicos
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Este é um portfólio profissional apresentando o **Bazar de Produtos Eletrônicos da Emma Tech**, especializado em produtos usados e seminovos com qualidade garantida e preços acessíveis.
 
-## Available Scripts
+## 🎯 **Sobre o Bazar Emma Tech**
 
-In the project directory, you can run:
+O **Bazar de Produtos Eletrônicos da Emma Tech** é especialista na venda de produtos eletrônicos usados e seminovos, oferecendo qualidade garantida, garantia estendida e suporte técnico especializado.
 
-### `npm start`
+## 🚀 **Nossas Categorias**
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+### **📱 Smartphones**
+- iPhones, Samsungs e outras marcas em ótimo estado
+- Bateria testada e funcionamento garantido
+- Produtos revisados e com garantia
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+### **💻 Notebooks**
+- Laptops de marcas reconhecidas
+- Revisados e com sistema operacional atualizado
+- Performance testada e garantida
 
-### `npm test`
+### **📱 Tablets**
+- iPads e tablets Android
+- Para trabalho, estudo ou entretenimento
+- Estado de conservação excelente
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### **🎧 Acessórios**
+- Fones, carregadores e capas
+- Produtos originais e compatíveis
+- Qualidade testada e aprovada
 
-### `npm run build`
+## ✨ **Nossos Diferenciais**
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### **Qualidade Garantida**
+- Todos os produtos passam por rigorosa inspeção técnica
+- Testes de funcionalidade e bateria
+- Estado de conservação verificado
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### **Garantia Estendida**
+- Garantia adicional além da original do fabricante
+- Cobertura para defeitos e mau funcionamento
+- Suporte técnico especializado
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### **Suporte Técnico**
+- Equipe especializada para auxiliar na escolha
+- Orientação sobre manutenção dos produtos
+- Atendimento personalizado
 
-### `npm run eject`
+### **Preços Acessíveis**
+- Produtos de qualidade com preços competitivos
+- Economia de até 50% em relação aos novos
+- Financiamento e parcelamento disponível
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+## 🛠️ **Como Funciona**
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### **1. Seleção Rigorosa**
+- Selecionamos apenas produtos em excelente estado
+- Critérios rigorosos de qualidade
+- Produtos de marcas reconhecidas
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+### **2. Teste Completo**
+- Cada produto passa por testes de funcionalidade
+- Verificação de bateria e componentes
+- Certificação de qualidade
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+### **3. Garantia e Suporte**
+- Garantia estendida para todos os produtos
+- Suporte técnico especializado
+- Assistência pós-venda
 
-## Learn More
+## 📁 **Estrutura do Projeto**
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```
+src/
+├── App.tsx          # Componente principal do bazar
+├── App.css          # Estilos clean e minimalistas
+├── index.tsx        # Ponto de entrada da aplicação
+├── index.css        # Estilos globais
+├── App.test.tsx     # Testes automatizados
+├── setupTests.ts    # Configuração dos testes
+└── reportWebVitals.ts # Métricas de performance
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 🛠️ **Como Executar**
+
+### **Pré-requisitos**
+- Node.js (versão 14 ou superior)
+- npm ou yarn
+
+### **Instalação**
+```bash
+npm install
+```
+
+### **Executar em modo de desenvolvimento**
+```bash
+npm start
+```
+
+A aplicação será aberta em [http://localhost:3000](http://localhost:3000)
+
+### **Executar testes**
+```bash
+npm test
+```
+
+### **Build para produção**
+```bash
+npm run build
+```
+
+## ✨ **Diferenciais do Bazar Emma Tech**
+
+- **🎯 Especialização**: Foco exclusivo em produtos eletrônicos
+- **🔒 Qualidade Garantida**: Rigorosa inspeção técnica
+- **📱 Marcas Reconhecidas**: Produtos de fabricantes confiáveis
+- **💰 Preços Acessíveis**: Economia significativa em relação aos novos
+- **🛠️ Suporte Técnico**: Equipe especializada para auxiliar
+
+## 🎨 **Design e UX**
+
+O portfólio apresenta um design clean e minimalista inspirado na estética Apple:
+
+- **Paleta de Cores**: Branco, cinzas sutis e preto elegante
+- **Tipografia**: Fonte system com hierarquia clara
+- **Layout**: Muito espaço em branco e organização limpa
+- **Elementos**: Bordas suaves e sombras sutis
+- **Responsividade**: Adaptável a todos os dispositivos
+
+## 📱 **Responsividade**
+
+Layout totalmente responsivo com:
+- **Desktop**: Grid de 4 colunas para categorias
+- **Tablet**: Layout adaptado com 2-3 colunas
+- **Mobile**: Layout em coluna única otimizado
+
+## 📞 **Contato**
+
+### **Informações de Contato**
+- **Email**: produtos@emmatech.com
+- **Telefone**: +55 (11) 99999-9999
+- **Localização**: São Paulo, Brasil
+- **Horário**: Seg-Sex: 9h às 18h | Sáb: 9h às 14h
+
+### **Oportunidades**
+- Compra de produtos eletrônicos usados
+- Venda de produtos eletrônicos seminovos
+- Suporte técnico e manutenção
+- Consultoria sobre produtos
+
+## 🔧 **Personalização**
+
+Para personalizar o portfólio:
+1. Edite o conteúdo em `src/App.tsx`
+2. Modifique os estilos em `src/App.css`
+3. Atualize as informações de contato
+4. Personalize cores e espaçamentos no CSS
+
+## 📄 **Licença**
+
+Este projeto é um portfólio profissional do Bazar de Produtos Eletrônicos da Emma Tech.

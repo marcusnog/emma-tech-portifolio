@@ -1,0 +1,67 @@
+.theme-toggle {
+  position: fixed;
+  top: 1.25rem;
+  right: 1.25rem;
+  z-index: 1000;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid rgba(0, 122, 255, 0.8);
+  outline-offset: 4px;
+  border-radius: 12px;
+}
+
+/* Track */
+.toggle-track {
+  width: 56px;
+  height: 28px;
+  background: var(--toggle-bg);
+  border-radius: 999px;
+  position: relative;
+  border: 2px solid var(--toggle-border);
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+
+/* Thumb */
+.toggle-thumb {
+  width: 20px;
+  height: 20px;
+  background: var(--toggle-thumb-bg);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 50%;
+  left: 4px;
+  transform: translateY(-50%);
+  transition: left 0.25s ease, background 0.25s ease, transform 0.25s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+[data-theme="dark"] .toggle-thumb {
+  left: calc(100% - 4px - 20px);
+}
+
+.moon-icon,
+.sun-icon {
+  font-size: 12px;
+  line-height: 1;
+}
+
+/* Cross-fade icons */
+[data-theme="dark"] .moon-icon { opacity: 1; }
+[data-theme="dark"] .sun-icon { opacity: 0; }
+[data-theme="light"] .moon-icon { opacity: 0; }
+[data-theme="light"] .sun-icon { opacity: 1; }
+
+/* Compact on small screens */
+@media (max-width: 768px) {
+  .toggle-track { width: 50px; height: 26px; }
+  .toggle-thumb { width: 18px; height: 18px; left: 4px; }
+  [data-theme="dark"] .toggle-thumb { left: calc(100% - 4px - 18px); }
+}
